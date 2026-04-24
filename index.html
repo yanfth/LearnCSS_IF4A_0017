@@ -1,55 +1,66 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
     <title>BelajarHTML</title>
 </head>
-
 <body>
     
     <header>
-        <h1>Hello Everyone</h1> 
-        
-        <div>
-            <ul>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#project">Project</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </div>
+        <h1 yanfth <span clas="accent">Yanfth.</span></h1>       
+        <nav>
+                <a href="#about-me">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#project">Project</a>
+                <a href="#contact">Contact</a>
+        </nav>
     </header>
 
     <main>
-        
-        <section id="about">
-            <h2>About Me</h2>
-            <p>Saya adalah seorang pemula Web Developer.</p>
 
-            <img src="gambar.jpeg" width="500px" height="600px" >
-
-        </section>
         
+            <section id="about-me">
+                <div class="hero-kiri">
+                    <h2>About Me</h2>
+                    <p>Saya adalah seorang pemula Web Developer.</p>
+
+                </div>
+                <div class="hero-kanan">
+                    <img src="./The 1975 - About You.jpeg"  >
+                </div>
+               
+
+            </section>
+        
+        
+            <!-- Skll Section -->
         <section id="skills">
             <h2>Skills</h2>
-
-            <article>
-                <h4>HTML</h4>
-                <img src="https://brandslogos.com/wp-content/uploads/images/large/html5-logo.png" width="500" height="500px">
-            </article>
-            
-            <article>
-                <h4>CSS</h4>
-                <img src="https://image.pngaaa.com/311/3920311-middle.png" width="500" height="500px">
-            </article>
-            
-            <article>
-                <h4>JavaScript</h4>
-                <img src="https://www.freepnglogos.com/uploads/javascript-png/png-javascript-badge-picture-8.png" width="500" height="500px">
-            </article>
-
+            <ul>
+                <li> <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" alt="JaavaScript">
+                    <p>JavaScript</p>
+                </li>
+                <li> <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" alt="JaavaScript">
+                    <p>JavaScript</p>
+                </li>
+                <li> <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" alt="JaavaScript">
+                    <p>JavaScript</p>
+                </li>
+                <li> <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" alt="JaavaScript">
+                    <p>JavaScript</p>
+                </li>
+                <li> <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" alt="JaavaScript">
+                    <p>JavaScript</p>
+                </li>
+                <li> <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" alt="JaavaScript">
+                    <p>JavaScript</p>
+                </li>
+                <li> <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" alt="JaavaScript">
+                    <p>JavaScript</p>
+                </li>
+            </ul>
         </section>
 
         <section id="project">
@@ -84,7 +95,7 @@
         <section id="contact">
             <h2>Contact</h2>
             
-            <form action="">
+            <form action="" method="post">
                 <div>
                     <label for="">Name:</label>
                     <input type="text" placeholder="Masukan Nama">
@@ -93,7 +104,7 @@
                     <label for="">Pesan:</label>
                     <input type="text" placeholder="Masukan Pesan">
                 </div>
-                <button">Kirim</button>
+                <button type="submit">Kirim</button>
             
             </form>
 
